@@ -1,9 +1,9 @@
 <?php
 //configuracion de la conexion
-$servername="sql200.infinityfree.com";
-$username="if0_39241802";
-$password="Familiacruz17";
-$dbname="if0_39241802_basedatos";
+$servername="sq*****";
+$username="if0_*****";
+$password="Fa*";
+$dbname="if0_3924*******";
 //crear conexion
 $conn = new mysqli($servername,$username,$password,$dbname);
 
